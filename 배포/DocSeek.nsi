@@ -11,7 +11,7 @@ SetCompressor /SOLID lzma
 !define MENUTXT "DocSeek으로 열기"
 
 Name "${APP}"
-OutFile "DocSeek_설치_v${VER}.exe"
+OutFile "DocSeek_Setup_v${VER}.exe"  ; GitHub 는 파일 이름의 한글을 지우므로 영문 이름
 ; 모든 사용자용: C:\Program Files\DocSeek (관리자 권한 필요)
 ; 색인·설정(data)은 사용자마다 %LOCALAPPDATA%\DocSeek\data 에 따로 저장됨
 InstallDir "$PROGRAMFILES64\DocSeek"
