@@ -33,7 +33,7 @@ from hwpsearch import pages as pv_pages
 APP_NAME = "DocSeek"
 APP_MAKER = "reizel"
 _MUTEX = None
-APP_VER = "0.08"   # 버전 규칙: 수정한 날 단위로 0.01씩 (같은 날 여러 번 고쳐도 한 번만 올림)
+APP_VER = "0.09"   # 버전 규칙: 수정한 날 단위로 0.01씩 (같은 날 여러 번 고쳐도 한 번만 올림)
 FROZEN = getattr(sys, "frozen", False)
 BASE = os.path.dirname(sys.executable if FROZEN else os.path.abspath(__file__))
 if FROZEN:
