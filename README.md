@@ -8,7 +8,7 @@ hwp·hwpx 등 문서의 **본문 내용**으로 파일을 찾는 검색기. 인�
 > 본 제품은 한글과컴퓨터의 한/글 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 
 ## 내려받기
-- 설치 파일: 이 저장소의 **Releases** 에서 `DocSeek_설치_vX.XX.exe` (Windows 10/11, 64비트)
+- 설치 파일: 이 저장소의 **Releases** 에서 `DocSeek_Setup_vX.XX.exe` (Windows 10/11, 64비트)
 - 코드 서명이 없어 처음 실행 때 Windows SmartScreen 경고가 뜰 수 있습니다 → `추가 정보` → `실행`
 - 소스로 실행: Python 3.10+ 설치 후 `실행.bat`
 
