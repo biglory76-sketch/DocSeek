@@ -5,8 +5,8 @@ SetCompressor /SOLID lzma
 
 ; 버전 규칙: 수정한 날 단위로 0.01씩 올림 (같은 날 여러 번 고쳐도 한 번만)
 !define APP "DocSeek"
-!define VER "0.08"
-!define VERNUM "0.0.8.0"
+!define VER "0.09"
+!define VERNUM "0.0.9.0"
 !define UNKEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\DocSeek"
 !define MENUTXT "DocSeek으로 열기"
 
