@@ -666,7 +666,7 @@ class Index:
 
     @staticmethod
     def strip_josa(t):
-        """'와이파이를' → '와이파이' (남는 말 2글자 이상일 때만)"""
+        """'예산을' → '예산' (남는 말 2글자 이상일 때만)"""
         if not _HANGUL.search(t[-1:] or ""):
             return t
         for j in _JOSA:
@@ -876,7 +876,7 @@ class Index:
             rows = [] if title_only else self._term_docs(t, synonyms, josa=False)
             # 파일명·제목 일치는 순위에는 항상 반영. include_name은 '파일명에만 있는 문서도 결과에 넣을지'만 결정
             in_name, in_title = self._name_files(t, synonyms, josa=False)
-            # 2) 그대로는 하나도 없을 때만 조사를 뗀 말로 ('와이파이를' → '와이파이')
+            # 2) 그대로는 하나도 없을 때만 조사를 뗀 말로 ('예산을' → '예산')
             if not rows and not in_name and not in_title and Index.strip_josa(t.lower()) != t.lower():
                 josa_used.add(t)
                 rows = [] if title_only else self._term_docs(t, synonyms, josa=True)
@@ -1195,7 +1195,7 @@ class Index:
         return self.con.execute("SELECT count(*) FROM fts WHERE fts MATCH ?", (_phrase(w),)).fetchone()[0]
 
     def suggest(self, term, limit=0.6):
-        """'와이파아' → '와이파이' (한 글자 바꾸기·넣기·빼기 중 색인에 실제로 가장 많은 것)
+        """'회의룩' → '회의록' (한 글자 바꾸기·넣기·빼기 중 색인에 실제로 가장 많은 것)
         limit초를 넘기면 진행 중인 SQL까지 끊고 포기 — 결과가 적을 때(종류를 좁혔을 때 등) 검색이 느려지지 않게"""
         deadline = time.time() + limit
         self.con.set_progress_handler(lambda: 1 if time.time() > deadline else 0, 2000)
